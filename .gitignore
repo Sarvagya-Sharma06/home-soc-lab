@@ -1,0 +1,12 @@
+*.iso
+*.vmdk
+*.vmx
+*.vmem
+*.vmsn
+*.vmsd
+*.nvram
+*.ova
+*.lck/
+*.key
+*.pem
+.env
